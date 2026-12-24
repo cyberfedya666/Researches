@@ -1,6 +1,6 @@
 # ICS/OT Refrigeration Sabotage
 
-Отчет: [Research(fridges).pdf](Research(fridges).pdf)
+Исследование: [Research(fridges).pdf](Research(fridges).pdf)
 Автор: Палагoв Федор (cyberfedya666)
 Период инцидента: октябрь - ноябрь 2026
 
